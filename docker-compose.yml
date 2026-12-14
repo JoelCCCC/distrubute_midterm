@@ -1,0 +1,10 @@
+services:
+  cassandra-demo:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: cassandra-visual-demo:latest
+    container_name: cassandra-visual-demo
+    ports:
+      - "${PORT:-8080}:80"
+    restart: unless-stopped
